@@ -138,6 +138,7 @@ Desarrollador de software apasionado por la tecnología, la programación y la c
   <a href="https://www.youtube.com/@6_bloq"><img src="https://img.shields.io/badge/-YouTube-141414?style=flat-square&logo=youtube&logoColor=white" alt="YouTube"/></a>
   <a href="https://discord.com/users/923050489262800928/"><img src="https://img.shields.io/badge/-Discord-141414?style=flat-square&logo=discord&logoColor=white" alt="Discord"/></a>
   <a href="https://www.instagram.com/6_bloq"><img src="https://img.shields.io/badge/-Instagram-141414?style=flat-square&logo=instagram&logoColor=white" alt="Instagram"/></a>
+  <a href="https://www.linkedin.com/in/ignacio-saavedra-guerra/"><img src="https://img.shields.io/badge/-LinkedIn-141414?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:ignacio.saavedra@sixbloq.dev"><img src="https://img.shields.io/badge/-Email-D8312A?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
@@ -149,6 +150,7 @@ Desarrollador de software apasionado por la tecnología, la programación y la c
 | `DISCORD` | [923050489262800928](https://discord.com/users/923050489262800928/) |
 | `YOUTUBE` | [@6_bloq](https://www.youtube.com/@6_bloq) |
 | `INSTAGRAM` | [@6_bloq](https://www.instagram.com/6_bloq) |
+| `LINKEDIN` | [ignacio-saavedra-guerra](https://www.linkedin.com/in/ignacio-saavedra-guerra/) |
 
 ---
 
