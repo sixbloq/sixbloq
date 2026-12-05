@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+  <!-- hanko / 判子 -->
+  <rect x="6" y="6" width="228" height="228" fill="#D8312A"/>
+  <rect x="22" y="22" width="196" height="196" fill="none" stroke="#E9E4D8" stroke-width="3" opacity="0.55"/>
+  <text x="120" y="166" text-anchor="middle" font-family="'Noto Sans CJK JP', sans-serif" font-weight="900" font-size="140" fill="#E9E4D8">六</text>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="400" viewBox="0 0 1600 400">
+  <!-- 6_BLOQ / Japanese brutalism masthead -->
+  <rect width="1600" height="400" fill="#E9E4D8"/>
+
+  <!-- grid -->
+  <g stroke="#141414" stroke-width="2">
+    <line x1="180" y1="0" x2="180" y2="340"/>
+    <line x1="0" y1="100" x2="1600" y2="100"/>
+    <line x1="0" y1="340" x2="1600" y2="340"/>
+    <line x1="1180" y1="100" x2="1180" y2="340"/>
+  </g>
+
+  <!-- red sun / seal -->
+  <circle cx="1315" cy="220" r="118" fill="#D8312A"/>
+  <text x="1315" y="270" text-anchor="middle" font-family="'Noto Sans CJK JP', sans-serif" font-weight="900" font-size="150" fill="#E9E4D8">六</text>
+
+  <!-- left black strip -->
+  <rect x="0" y="0" width="180" height="340" fill="#141414"/>
+  <g fill="#E9E4D8" font-family="'Noto Sans CJK JP', sans-serif" font-weight="700" font-size="46" text-anchor="middle">
+    <text x="90" y="80">ブ</text>
+    <text x="90" y="140">ル</text>
+    <text x="90" y="200">ー</text>
+    <text x="90" y="260">タ</text>
+    <text x="90" y="320">ル</text>
+  </g>
+
+  <!-- top meta -->
+  <g fill="#141414" font-family="'JetBrainsMono Nerd Font Mono', monospace" font-size="20" letter-spacing="3">
+    <text x="210" y="45">PROFILE / プロフィール</text>
+    <text x="210" y="76">LOCATION: SANTIAGO, CL ── UTC-3</text>
+  </g>
+
+  <!-- big name -->
+  <text x="204" y="286" font-family="'JetBrainsMono Nerd Font Mono', monospace" font-weight="800" font-size="190" letter-spacing="-12" fill="#141414">6_BLOQ</text>
+
+  <!-- subtitle -->
+  <text x="216" y="322" font-family="'JetBrainsMono Nerd Font Mono', monospace" font-size="22" letter-spacing="2" fill="#141414">IGNACIO ADONIS SAAVEDRA GUERRA</text>
+
+  <!-- bottom bar -->
+  <rect x="0" y="340" width="1600" height="60" fill="#141414"/>
+  <text x="30" y="377" font-family="'Noto Sans CJK JP', monospace" font-size="20" fill="#E9E4D8" letter-spacing="2">開発者 ─ DEV · PENTEST · VR · FIVEM · RP</text>
+  <text x="1570" y="377" text-anchor="end" font-family="'JetBrainsMono Nerd Font Mono', monospace" font-size="20" fill="#E9E4D8" letter-spacing="2">SANTIAGO, CL ─ UTC-3 ─ github.com/sixbloq</text>
+</svg>
