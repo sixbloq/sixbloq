@@ -122,12 +122,7 @@ Desarrollador de software apasionado por la tecnología, la programación y la c
 ## ▌06 ── 統計 / ESTADÍSTICAS
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sixbloq&show_icons=true&bg_color=141414&title_color=D8312A&icon_color=D8312A&text_color=E9E4D8&hide_border=true&count_private=true" alt="GitHub Stats" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sixbloq&layout=compact&bg_color=141414&title_color=D8312A&text_color=E9E4D8&hide_border=true" alt="Top Langs" height="165"/>
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=sixbloq&background=141414&ring=D8312A&fire=D8312A&currStreakLabel=E9E4D8&sideLabels=E9E4D8&dates=8A8578&border=2E2E2E&locale=es" alt="GitHub Streak"/>
+  <img src="./assets/stats.svg" alt="Estadísticas de GitHub de sixbloq: repositorios, estrellas, años y lenguajes" width="100%"/>
 </div>
 
 ---
